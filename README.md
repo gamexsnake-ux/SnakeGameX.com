@@ -4,7 +4,7 @@ Official showcase, controls reference, and strategy documentation for **[SnakeGa
 
 ## Live Links
 - **Play the Game:** [https://snakegamex.com](https://snakegamex.com/)
-- **Documentation Page:** `https://<your-username>.github.io/<repo-name>/`
+- **Documentation Page:** `[https://<your-username>.github.io/<repo-name>/](https://gamexsnake-ux.github.io/SnakeGameX.com/)`
 
 ## Why Play SnakeGameX?
 - **Instant Load:** Runs directly in the browser with no downloads or account requirements.
